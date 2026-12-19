@@ -1,0 +1,24 @@
+PRAKTIKUM PJ1 RET503
+YOLO26n OBJECT DETECTION
+
+DATASET
+Jumlah kelas: 2
+Class 0: Blue Left Arrow
+Class 1: Green Right Arrow
+
+HASIL VALIDASI
+               Precision    Recall     mAP50  mAP50-95
+Experiment                                            
+E1_Pretrained   0.983824  1.000000  0.994499  0.802528
+E2_Scratch      0.511946  0.974845  0.594456  0.381943
+E3_Tuning       0.982452  1.000000  0.994087  0.809950
+
+MODEL TERBAIK
+E3_Tuning
+
+HASIL TEST
+   Metric    Value
+Precision 0.975719
+   Recall 0.981481
+    mAP50 0.988360
+ mAP50-95 0.788929
